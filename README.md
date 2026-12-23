@@ -12,6 +12,10 @@ If you just want to set up the project on your own computer, the contribution gu
 
 See the [getting-started starter](examples/getting-started/README.md) for a runnable Draftail 2.0.0 example with pinned React 16 dependencies and a lockfile.
 
+## Draftail skill
+
+The [Draftail skill](skills/draftail/SKILL.md) helps coding agents work with entities, editor state, persistence, and Wagtail integrations. To use it in a project that supports agent skills, copy the entire `skills/draftail` directory to `.agents/skills/draftail` in that project.
+
 ## Credits
 
 The Draftail website is built with [Docusaurus](https://docusaurus.io/). Its search is powered by [Algolia DocSearch](https://docsearch.algolia.com/), and the site is powered by [Netlify](https://www.netlify.com/). Image credit: [FxEmojis](https://github.com/mozilla/fxemoji).
