@@ -15,20 +15,22 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
           node-version-file: ".node-version"
-      - run: npm ci
+      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
+        with:
+          cache: true
+      - run: pnpm install --frozen-lockfile
       # Test Git hooks in CI, to make sure script upgrades do not break them.
-      - run: npm run prepare
+      - run: pnpm run prepare
       # Test commit message validation in CI.
-      - run: git log -1 --pretty=%B >> latest.log && npx --no -- commitlint --edit latest.log
+      - run: git log -1 --pretty=%B >> latest.log && pnpm exec commitlint --edit latest.log
       - uses: biomejs/setup-biome@4c91541eaada48f67d7dbd7833600ce162b68f51 # v2
       - run: biome ci
-      - run: npx prettier --check '**/*.{md,yaml,yml,html}'
-      - run: npx tsc --noEmit
+      - run: pnpm exec prettier --check '**/*.{md,yaml,yml,html}'
+      - run: pnpm exec tsc --noEmit
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --no-progress --hidden .
-      - run: npm run build
-      - run: npm ci --prefix examples/getting-started
-      - run: npm run build --prefix examples/getting-started
-      - run: npx playwright install --with-deps chromium
-      - run: npm run test:smoke
+      - run: pnpm run build
+      - run: pnpm --filter draftail-getting-started run build
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm run test:smoke

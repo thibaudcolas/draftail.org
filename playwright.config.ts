@@ -13,13 +13,13 @@ export default defineConfig({
   ],
   webServer: [
     {
-      command: "npm run serve -- --host 127.0.0.1 --port 3000 --no-open",
+      command: "pnpm run serve --host 127.0.0.1 --port 3000 --no-open",
       url: "http://127.0.0.1:3000",
       reuseExistingServer: false,
     },
     {
       command:
-        "npm run serve --prefix examples/getting-started -- --port 4173 --strictPort",
+        "pnpm --filter draftail-getting-started run serve --port 4173 --strictPort",
       url: "http://127.0.0.1:4173",
       reuseExistingServer: false,
     },

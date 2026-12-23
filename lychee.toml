@@ -1,5 +1,5 @@
 # Link checking configuration for lychee – https://lychee.cli.rs
-# Run locally with `npm run check-links`; also runs in CI.
+# Run locally with `pnpm run check-links`; also runs in CI.
 
 # Local development URLs do not require a running server during link checks.
 exclude_loopback = true

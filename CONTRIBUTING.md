@@ -8,39 +8,42 @@ We welcome all support, whether on bug reports, feature requests, code, design, 
 
 ### Install
 
-> Clone the project on your computer, and install [Node](https://nodejs.org). This project also uses [nvm](https://github.com/creationix/nvm).
+> Clone the project on your computer, and install [Node](https://nodejs.org) and [pnpm](https://pnpm.io/installation). This project also uses [nvm](https://github.com/creationix/nvm).
 
 ```sh
 nvm install "$(cat .node-version)"
-# Then, install all project dependencies.
-npm install
+# Install all project dependencies, including the runnable starter.
+pnpm install --frozen-lockfile
 ```
+
+The pnpm version is pinned in `package.json`. Run the install command in each new Git worktree. Each worktree gets its own `node_modules` with links to the shared pnpm store, so worktrees on the same filesystem reuse installed packages. Run `pnpm store path` to see the store location.
+
+If you previously installed with npm, remove the old `node_modules` directories at the repository root and in `examples/getting-started/` before the first pnpm install.
 
 ### Working on the project
 
 ```sh
 # Start the dev server at http://localhost:3000.
-npm start
+pnpm start
 
 # Production build, and local preview of it.
-npm run build
-npm run serve
+pnpm run build
+pnpm run serve
 
 # Lint, format, and type-check (also run in CI).
-npm run lint
-npm run format
+pnpm run lint
+pnpm run format
 
 # Browser smoke tests against the production build.
-npx playwright install chromium
-npm ci --prefix examples/getting-started
-npm run build --prefix examples/getting-started
-npm run build
-npm run test:smoke
+pnpm exec playwright install chromium
+pnpm --filter draftail-getting-started run build
+pnpm run build
+pnpm run test:smoke
 ```
 
 The browser suite checks desktop and mobile layouts, documentation navigation, demo frame loading and keyboard exit, and starter persistence. Hosted demos use fixtures in CI so external outages do not fail site changes; check the live demos separately before releases.
 
-Git hooks are installed automatically with `npm install` (via `npm run prepare`). They format staged files, run Biome, Prettier, and `tsc --noEmit`, and validate commit messages with commitlint.
+Git hooks are installed automatically with `pnpm install` (via `pnpm run prepare`). They format staged files, run Biome, Prettier, and `tsc --noEmit`, and validate commit messages with commitlint.
 
 ### Releases
 
@@ -49,7 +52,7 @@ The website is automatically published on every push to main, with [Netlify](htt
 ## Documentation management
 
 - Documentation for the upcoming version lives in `docs/`. Published versions are snapshot in `versioned_docs/`, listed in `versions.json`.
-- To release a new documentation version, run `npm run version X.Y.Z`.
+- To release a new documentation version, run `pnpm run version X.Y.Z`.
 - Always use [relative file links](https://docusaurus.io/docs/markdown-features/links) to `.md` files inside Markdown docs to preserve link validation, and in-editor file navigation.
 
 ## Favicons

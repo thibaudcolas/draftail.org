@@ -60,6 +60,7 @@
       packageNames: [
         "@docusaurus/core",
         "@docusaurus/module-type-aliases",
+        "@docusaurus/plugin-content-docs",
         "@docusaurus/preset-classic",
         "@docusaurus/tsconfig",
         "@docusaurus/types",
