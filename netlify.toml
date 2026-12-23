@@ -5,3 +5,11 @@
 [build.environment]
   NODE_VERSION = "26"
   PNPM_FLAGS = "--frozen-lockfile"
+  # Keep function dependencies inside the directory Netlify packages.
+  DRAFTAIL_STORE_TYPE = "project"
+
+[functions]
+  directory = "netlify/functions"
+
+[functions.mcp]
+  included_files = ["netlify/generated/docs.json"]

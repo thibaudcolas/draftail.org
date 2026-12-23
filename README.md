@@ -12,6 +12,12 @@ If you just want to set up the project on your own computer, the contribution gu
 
 See the [getting-started starter](examples/getting-started/README.md) for a runnable Draftail 2.0.0 example with pinned React 16 dependencies and a lockfile.
 
+## Documentation MCP server
+
+Connect an MCP client to `https://www.draftail.org/mcp` using Streamable HTTP. The public server requires no API key. It covers the next, unreleased Draftail documentation and the bundled Draft.js reference.
+
+Use `search` with a query such as `custom link entities`, then pass a result ID such as `introduction/entities` to `fetch` for the full Markdown page. Both tools are read-only. See [local development and testing](CONTRIBUTING.md#documentation-mcp-server).
+
 ## Draftail skill
 
 The [Draftail skill](skills/draftail/SKILL.md) helps coding agents work with entities, editor state, persistence, and Wagtail integrations. To use it in a project that supports agent skills, copy the entire `skills/draftail` directory to `.agents/skills/draftail` in that project.

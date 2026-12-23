@@ -97,3 +97,7 @@ lib64
 # Harbor evaluation workspaces and trial logs
 /evals/generated/
 /evals/jobs/
+
+# Netlify local state and generated MCP search index
+.netlify/
+/netlify/generated/

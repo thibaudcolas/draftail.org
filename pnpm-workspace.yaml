@@ -2,7 +2,7 @@ packages:
   - examples/getting-started
 
 # Share the installed dependency graph across local Git worktrees.
-virtualStoreType: global
+virtualStoreType: ${DRAFTAIL_STORE_TYPE:-global}
 
 allowBuilds:
   # core-js prints a funding message and fsevents ships a prebuilt binary.

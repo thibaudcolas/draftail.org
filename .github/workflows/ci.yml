@@ -30,6 +30,7 @@ jobs:
         with:
           args: --no-progress --hidden .
       - run: pnpm run build
+      - run: pnpm run test:mcp
       - run: pnpm --filter draftail-getting-started run build
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm run test:smoke
