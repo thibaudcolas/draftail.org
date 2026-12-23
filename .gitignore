@@ -93,3 +93,7 @@ lib64
 # Browser test artifacts
 /playwright-report/
 /test-results/
+
+# Harbor evaluation workspaces and trial logs
+/evals/generated/
+/evals/jobs/

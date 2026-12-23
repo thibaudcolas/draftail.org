@@ -1,5 +1,5 @@
 module.exports = {
-  "*.{css,js,ts,tsx,json,jsonc,json5}": [
+  "*.{css,js,cjs,mjs,ts,tsx,json,jsonc,json5}": [
     "biome check --write --no-errors-on-unmatched",
   ],
   "*.{md,yml,yaml,html}": ["prettier --write"],
