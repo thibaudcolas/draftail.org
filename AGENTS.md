@@ -49,7 +49,7 @@ Documentation lives in `docs/`, with the current draft of the next version. Publ
 
 - `onBrokenLinks` and `onBrokenMarkdownLinks` are `"log"` on purpose – do not treat link warnings as build failures to fix.
 - Documentation versioning: current content goes in `docs/`; run `pnpm run version X.Y.Z` to snapshot it into `versioned_docs/version-X.Y.Z/` and update `versions.json`. Never edit published versions except for corrections, applied to the matching `versioned_docs/` snapshot.
-- Search is Algolia DocSearch, filtered to the latest stable version. The index config is managed in [algolia/docsearch-configs](https://github.com/algolia/docsearch-configs/blob/master/configs/draftail.json).
+- The Algolia DocSearch index name and contextual search settings are in [docusaurus.config.ts](docusaurus.config.ts) under `themeConfig.algolia`.
 - The site also publishes `llms.txt` files generated from the docs by `docusaurus-plugin-llms`, configured in `docusaurus.config.ts`. Regenerating docs content may require reviewing those include/exclude patterns.
 - The index page demo uses static HTML exported with [draftjs_exporter](https://github.com/springload/draftjs_exporter) for SEO and loading performance. See [CONTRIBUTING.md](CONTRIBUTING.md#static-editor-content) to regenerate it.
 

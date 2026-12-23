@@ -47,7 +47,7 @@ Git hooks are installed automatically with `pnpm install` (via `pnpm run prepare
 
 ### Releases
 
-The website is automatically published on every push to main, with [Netlify](https://www.netlify.com). The search engine index is automatically rebuilt every 24hrs. Full config: [algolia/docsearch-configs:draftail.json](https://github.com/algolia/docsearch-configs/blob/master/configs/draftail.json)
+The website is automatically published on every push to main, with [Netlify](https://www.netlify.com). The search engine index is automatically rebuilt every 24 hours. See [docusaurus.config.ts](docusaurus.config.ts) for the site’s Algolia DocSearch settings.
 
 ## Documentation management
 
