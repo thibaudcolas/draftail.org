@@ -23,8 +23,7 @@ jobs:
       - run: pnpm run prepare
       # Test commit message validation in CI.
       - run: git log -1 --pretty=%B >> latest.log && pnpm exec commitlint --edit latest.log
-      - uses: biomejs/setup-biome@4c91541eaada48f67d7dbd7833600ce162b68f51 # v2
-      - run: biome ci
+      - run: pnpm exec biome ci
       - run: pnpm exec prettier --check '**/*.{md,yaml,yml,html}'
       - run: pnpm exec tsc --noEmit
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
