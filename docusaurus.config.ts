@@ -215,6 +215,10 @@ const config: Config = {
               label: "Versions",
               to: "versions",
             },
+            {
+              label: "Documentation formats",
+              to: "documentation-formats",
+            },
           ],
         },
         {
