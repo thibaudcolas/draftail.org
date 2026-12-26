@@ -183,7 +183,7 @@ importers:
         version: 2.1.1
       minisearch:
         specifier: ^7.2.0
-        version: 7.2.0
+        version: 7.3.0
       prism-react-renderer:
         specifier: 2.4.1
         version: 2.4.1(react@19.3.1)
@@ -4504,8 +4504,8 @@ packages:
       uglify-js:
         optional: true
 
-  minisearch@7.2.0:
-    resolution: {integrity: sha512-dqT2XBYUOZOiC5t2HRnwADjhNS2cecp9u+TJRiJ1Qp/f5qjkeT5APcGPjHw+bz89Ms8Jp+cG4AlE+QZ/QnDglg==}
+  minisearch@7.3.0:
+    resolution: {integrity: sha512-dFOn261UbRa6cNNnqBCclMQhxfsCKj1RoiYADll9z38mk0Usk791AASyc3iznUCXTmzRu7W0Gpd+tQJ6hlzKdQ==}
 
   mrmime@2.0.1:
     resolution: {integrity: sha512-Y3wQdFg2Va6etvQ5I82yUhGdsKrcYox6p7FfL1LbK2J4V01F9TGlepTIhnK24t7koZibmg82KGglhA1XK5IsLQ==}
@@ -11872,7 +11872,7 @@ snapshots:
       postcss: 8.5.30
       svgo: 3.3.5
 
-  minisearch@7.2.0: {}
+  minisearch@7.3.0: {}
 
   mrmime@2.0.1: {}
 
