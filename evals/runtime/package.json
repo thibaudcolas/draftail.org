@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "draft-js": "0.10.5",
+    "draft-js": "0.11.7",
     "draftail": "2.0.1",
     "react": "16.14.0",
     "react-dom": "16.14.0"
