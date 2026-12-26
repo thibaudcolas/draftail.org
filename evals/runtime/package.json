@@ -5,7 +5,7 @@
   "dependencies": {
     "draft-js": "0.10.5",
     "draftail": "2.0.1",
-    "react": "16.14.0",
-    "react-dom": "16.14.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   }
 }
