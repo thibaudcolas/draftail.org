@@ -19,7 +19,7 @@
     "Firefox ESR",
     "not OperaMini all"
   ],
-  "packageManager": "pnpm@12.8.1",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@docusaurus/core": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
